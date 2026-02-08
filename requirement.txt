@@ -1,1 +1,19 @@
 
+# Core LangChain framework
+langchain>=0.1.0
+
+# Hugging Face embeddings
+sentence-transformers>=2.2.2
+transformers>=4.36.0
+torch>=2.0.0
+
+# Vector databases
+faiss-cpu>=1.7.4
+chromadb>=0.4.22
+
+# Document handling & utilities
+pydantic>=2.5.0
+numpy>=1.24.0
+
+# GUI (comes with Python, but listed for clarity)
+tk
